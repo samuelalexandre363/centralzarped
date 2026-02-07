@@ -1,7 +1,7 @@
 "use client"
 
 import { usePathname, useRouter } from "next/navigation"
-import { Home, Filter, CheckSquare } from "lucide-react"
+import { Home, Filter, CheckSquare, Video } from "lucide-react"
 import { cn } from "@/lib/utils"
 
 interface SidebarProps {
@@ -12,6 +12,7 @@ const menuItems = [
   { icon: Home, label: "Dashboard", href: "/" },
   { icon: Filter, label: "Funis", href: "/funis" },
   { icon: CheckSquare, label: "Lista de Tarefas", href: "/tarefas" },
+  { icon: Video, label: "Editor de Reels", href: "/reels-editor" },
 ]
 
 export function Sidebar({ className }: SidebarProps) {
