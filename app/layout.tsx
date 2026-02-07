@@ -1,13 +1,19 @@
 import type React from "react"
 import type { Metadata } from "next"
-import { Inter } from "next/font/google"
+import localFont from "next/font/local"
 import { Analytics } from "@vercel/analytics/next"
 import { DashboardProvider } from "@/lib/contexts/dashboard-context"
 import { FunnelProvider } from "@/lib/contexts/funnel-context"
 import { TasksProvider } from "@/lib/contexts/tasks-context"
 import "./globals.css"
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-sans" })
+const inter = localFont({
+  src: [
+    { path: "../public/fonts/LiberationSans-Regular.ttf", weight: "400", style: "normal" },
+    { path: "../public/fonts/LiberationSans-Bold.ttf", weight: "700", style: "normal" },
+  ],
+  variable: "--font-sans",
+})
 
 export const metadata: Metadata = {
   title: "Dashboard Comercial",
